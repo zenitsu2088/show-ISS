@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ایستگاه فضایی بین‌المللی از تهران کی دیده می‌شه؟</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: Tahoma, "Segoe UI", system-ui, sans-serif;
+    margin: 0;
+    padding: 1.5rem 1rem 3rem;
+    background: radial-gradient(circle at 20% 10%, #1e293b 0%, #0b1120 55%, #060912 100%);
+    color: #f1f5f9;
+    min-height: 100vh;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 1.5rem; }
+  h1 { font-size: 1.7rem; margin: 0 0 .4rem; }
+  .sub { color: #94a3b8; font-size: .95rem; line-height: 1.9; }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; margin: 1.2rem 0; }
+  .chip {
+    background: rgba(56,189,248,.12); color: #7dd3fc;
+    border: 1px solid rgba(56,189,248,.3);
+    padding: .4rem .9rem; border-radius: 999px; font-size: .85rem;
+  }
+  .explain {
+    background: rgba(30,41,59,.6); border: 1px solid #334155;
+    border-radius: 12px; padding: 1rem 1.2rem; margin-bottom: 1.5rem;
+    font-size: .9rem; line-height: 2; color: #cbd5e1;
+  }
+  .explain b { color: #f8fafc; }
+  .status { text-align: center; padding: 2rem 1rem; color: #7dd3fc; font-size: 1.05rem; }
+  .error { color: #fca5a5; }
+
+  /* بهترین رصد بعدی */
+  .best {
+    background: linear-gradient(135deg, #065f46, #047857);
+    border: 1px solid #10b981;
+    border-radius: 16px; padding: 1.4rem; margin-bottom: 1.5rem;
+    box-shadow: 0 0 30px rgba(16,185,129,.25); text-align: center;
+  }
+  .best .k { font-size: .85rem; color: #a7f3d0; letter-spacing: .5px; }
+  .best .big { font-size: 1.9rem; font-weight: bold; margin: .3rem 0; }
+  .best .when { font-size: 1.05rem; color: #d1fae5; }
+  .best .none { font-size: 1.1rem; }
+
+  .card {
+    background: rgba(30,41,59,.75); border: 1px solid #334155;
+    border-radius: 14px; padding: 1.1rem 1.3rem; margin-bottom: 1rem;
+  }
+  .card.vis { border-color: #10b981; }
+  .card-head {
+    display: flex; justify-content: space-between; align-items: center;
+    gap: .5rem; margin-bottom: .8rem;
+    border-bottom: 1px solid #334155; padding-bottom: .7rem;
+  }
+  .card-date { font-weight: bold; font-size: 1.05rem; }
+  .badge {
+    font-size: .75rem; font-weight: bold; padding: .3rem .6rem;
+    border-radius: 8px; white-space: nowrap;
+  }
+  .badge-vis { background: #10b981; color: #052e16; }
+  .badge-hid { background: #475569; color: #e2e8f0; }
+  .rows { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem .8rem; }
+  .row { display: flex; justify-content: space-between; font-size: .9rem; }
+  .row .lbl { color: #94a3b8; }
+  .row .v { font-weight: 600; }
+  .foot { text-align: center; color: #64748b; font-size: .8rem; margin-top: 2rem; line-height: 2; }
+  a { color: #7dd3fc; }
+  @media (max-width: 480px) { .rows { grid-template-columns: 1fr; } h1 { font-size: 1.35rem; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🛰️ ایستگاه فضایی بین‌المللی کی از تهران دیده می‌شه؟</h1>
+    <p class="sub">پیش‌بینی عبورهای بعدی ایستگاه فضایی (ISS) از آسمان تهران<br>به وقت محلی ایران (IRST)</p>
+  </header>
+
+  <div class="chips">
+    <span class="chip">📍 تهران — ۳۵.۶۹° شمالی، ۵۱.۳۹° شرقی</span>
+    <span class="chip">🕒 ساعت محلی ایران</span>
+  </div>
+
+  <div class="explain">
+    <b>«قابل دیدن» یعنی چی؟</b><br>
+    ایستگاه نور خودش رو تولید نمی‌کنه؛ مثل یک آینه‌ی بزرگ نور خورشید رو منعکس می‌کنه.
+    برای اینکه با چشم غیرمسلح ببینیدش باید هر سه شرط با هم برقرار باشه:
+    <br>۱) <b>آسمان شما تاریک باشه</b> (کمی بعد از غروب یا کمی قبل از طلوع)،
+    <br>۲) <b>خودِ ایستگاه هنوز زیر نور خورشید باشه</b> (چون ۴۰۰ کیلومتر بالاتر از زمینه)،
+    <br>۳) <b>به‌اندازه‌ی کافی بالای افق</b> بیاد (بیشتر از ~۱۰ درجه).
+    <br>در این صفحه فقط عبورهای <span style="color:#6ee7b7"><b>قابل دیدن</b></span> نمایش داده می‌شن؛ عبورهایی که در روشنایی روز یا در سایه‌ی زمین‌اند نشون داده نمی‌شن.
+  </div>
+
+  <div id="best"></div>
+  <div id="status" class="status">در حال محاسبه‌ی مسیر ایستگاه فضایی... ⏳</div>
+  <div id="list"></div>
+
+  <div class="foot">
+    داده‌ها از سرویس‌های عمومی رصد ماهواره (PolluxLabs / terrestre.ar) بر پایه‌ی داده‌های مداری Celestrak.<br>
+    این یک تخمین است؛ آلودگی نوری تهران، کوه‌ها و ساختمان‌ها ممکنه دید واقعی رو محدود کنن.<br>
+    پیش‌بینی‌های چند روز آینده دقیق‌ترند؛ روزهای دورتر ممکنه کمی تغییر کنن.
+  </div>
+</div>
+
+<script>
+const LAT = 35.6892, LON = 51.3890;
+
+// فرمت‌کننده‌های زمان به وقت تهران
+const faDate = new Intl.DateTimeFormat('fa-IR', {
+  timeZone: 'Asia/Tehran', weekday: 'long', day: 'numeric', month: 'long'
+});
+const faTime = new Intl.DateTimeFormat('fa-IR', {
+  timeZone: 'Asia/Tehran', hour: '2-digit', minute: '2-digit', hour12: false
+});
+const COMPASS = {
+  N:'شمال', NNE:'شمال‌شمال‌شرقی', NE:'شمال‌شرقی', ENE:'شرق‌شمال‌شرقی',
+  E:'شرق', ESE:'شرق‌جنوب‌شرقی', SE:'جنوب‌شرقی', SSE:'جنوب‌جنوب‌شرقی',
+  S:'جنوب', SSW:'جنوب‌جنوب‌غربی', SW:'جنوب‌غربی', WSW:'غرب‌جنوب‌غربی',
+  W:'غرب', WNW:'غرب‌شمال‌غربی', NW:'شمال‌غربی', NNW:'شمال‌شمال‌غربی'};
+const dir = c => c ? `${COMPASS[c] || c} (${c})` : '—';
+
+// ---- منبع اصلی: PolluxLabs ----
+async function fromPollux() {
+  const r = await fetch(`https://iss-api.polluxlabs.io/iss-pass?lat=${LAT}&lon=${LON}&n=20`);
+  if (!r.ok) throw new Error('pollux ' + r.status);
+  const d = await r.json();
+  return (d.passes || []).map(p => ({
+    rise: p.rise.time,
+    dur: p.duration_sec,
+    maxEl: p.culmination.elevation_deg,
+    from: p.rise.compass, to: p.set.compass,
+    visible: !!p.visible
+  }));
+}
+
+// ---- منبع پشتیبان: sat.terrestre.ar ----
+async function fromTerrestre() {
+  const r = await fetch(`https://sat.terrestre.ar/passes/25544?lat=${LAT}&lon=${LON}&limit=20&days=10`);
+  if (!r.ok) throw new Error('terrestre ' + r.status);
+  const d = await r.json();
+  return (d || []).map(p => ({
+    rise: p.rise.utc_datetime.replace(' ', 'T'),
+    dur: p.set.utc_timestamp - p.rise.utc_timestamp,
+    maxEl: parseFloat(p.culmination.alt),
+    from: p.rise.az_octant, to: p.set.az_octant,
+    visible: !!p.visible
+  }));
+}
+
+function fmtDur(s) {
+  const m = Math.floor(s / 60), sec = s % 60;
+  return m > 0 ? `${m} دقیقه و ${sec} ثانیه` : `${sec} ثانیه`;
+}
+
+function render(passes) {
+  const status = document.getElementById('status');
+  const list = document.getElementById('list');
+  const bestBox = document.getElementById('best');
+  status.style.display = 'none';
+
+  // فقط عبورهای قابل دیدن رو نگه می‌داریم
+  const visible = passes.filter(p => p.visible);
+
+  // کارت «بهترین رصد بعدی»
+  if (visible.length) {
+    const b = visible[0];
+    const d = new Date(b.rise);
+    bestBox.innerHTML = `
+      <div class="best">
+        <div class="k">نزدیک‌ترین زمانی که می‌تونید ایستگاه فضایی رو ببینید 👀</div>
+        <div class="big">${faTime.format(d)}</div>
+        <div class="when">${faDate.format(d)}</div>
+        <div class="when" style="margin-top:.5rem;font-size:.9rem;">
+          به سمت آسمان از ${dir(b.from)} نگاه کنید · مدت: ${fmtDur(b.dur)}
+        </div>
+      </div>`;
+  } else {
+    bestBox.innerHTML = `
+      <div class="best" style="background:linear-gradient(135deg,#334155,#1e293b);border-color:#475569;box-shadow:none;">
+        <div class="none">در روزهای نزدیک عبور <b>قابل دیدن</b>ی پیدا نشد.</div>
+        <div class="when" style="margin-top:.4rem;font-size:.9rem;color:#94a3b8;">ایستگاه عبور می‌کنه، ولی یا در روشنایی روزه یا در سایه‌ی زمین.</div>
+      </div>`;
+  }
+
+  // فقط عبورهای قابل دیدن
+  list.innerHTML = visible.map(p => {
+    const d = new Date(p.rise);
+    return `
+      <div class="card vis">
+        <div class="card-head">
+          <span class="card-date">${faDate.format(d)} — ساعت ${faTime.format(d)}</span>
+          <span class="badge badge-vis">🔭 قابل دیدن</span>
+        </div>
+        <div class="rows">
+          <div class="row"><span class="lbl">مدت عبور</span><span class="v">${fmtDur(p.dur)}</span></div>
+          <div class="row"><span class="lbl">بیشترین ارتفاع</span><span class="v">${Math.round(p.maxEl)}°</span></div>
+          <div class="row"><span class="lbl">ظاهر شدن از</span><span class="v">${dir(p.from)}</span></div>
+          <div class="row"><span class="lbl">ناپدید شدن در</span><span class="v">${dir(p.to)}</span></div>
+        </div>
+      </div>`;
+  }).join('');
+}
+
+async function load() {
+  const status = document.getElementById('status');
+  let passes;
+  try {
+    passes = await fromPollux();
+  } catch (e1) {
+    try {
+      passes = await fromTerrestre();
+    } catch (e2) {
+      status.className = 'status error';
+      status.textContent = '❌ در حال حاضر ارتباط با سرویس رصد برقرار نشد. لطفاً بعداً دوباره امتحان کنید.';
+      return;
+    }
+  }
+  if (!passes || !passes.length) {
+    status.style.display = 'none';
+    document.getElementById('best').innerHTML =
+      '<div class="best" style="background:linear-gradient(135deg,#334155,#1e293b);border-color:#475569;box-shadow:none;">' +
+      '<div class="none">در روزهای آینده عبور قابل دیدنی پیدا نشد.</div></div>';
+    return;
+  }
+  render(passes);
+}
+load();
+</script>
+</body>
+</html>
